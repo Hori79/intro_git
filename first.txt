@@ -1,1 +1,3 @@
 練習用です
+・git add
+・git commit
